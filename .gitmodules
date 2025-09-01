@@ -1,0 +1,6 @@
+[submodule "MedRa_backend"]
+	path = MedRa_backend
+	url = https://github.com/deleepah1234/MedRa_backend.git
+[submodule "MedRA_frontend"]
+	path = MedRA_frontend
+	url = https://github.com/deleepah1234/MedRA_frontend.git
